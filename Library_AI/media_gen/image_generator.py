@@ -3,7 +3,7 @@ import os
 import hashlib
 from django.core.cache import cache
 
-STABILITY_API_KEY = "sk-zg027ArNEiNxC2SefdjgmUbpjBwCBR2uOmALJPgSrClvnJDW"
+STABILITY_API_KEY = ""
 STABILITY_URL = "https://api.stability.ai/v2beta/stable-image/generate/ultra"
 
 def generate_image(prompt_text: str, save_dir: str = "generated_images") -> str | None:
